@@ -8,20 +8,20 @@ Five years at Best Buy, four of them fully remote, taking about 50 calls a day a
 
 - **Inbound sales.** Qualify needs, handle objections, close, and book the next step. At Best Buy that meant protection plans, Geek Squad installs and repeat customers.
 - **Customer experience.** 522 items sold through live auctions on Whatnot, with a 5-star rating across 175 reviews. I handle listings, packing and shipping myself.
-- **Web and AI builds.** Websites and tools for real clients and creators, built with Claude Code and hosted on GitHub Pages.
+- **Web and AI builds.** Websites and tools for real clients and creators, built with Claude Code and hosted on Cloudflare and GitHub Pages.
 
 ## Featured projects
 
 <table>
 <tr>
-<td width="50%"><a href="https://jacobdvaldez.github.io/vanboys-partnerships/"><img src="assets/vanboys.jpg" alt="Van Boys Partnerships homepage"></a></td>
+<td width="50%"><a href="https://vanboys.link"><img src="assets/vanboys-link.jpg" alt="vanboys.link link-in-bio page"></a></td>
 <td width="50%"><a href="https://jacobdvaldez.github.io/1up-photo-to-listing-demo/"><img src="assets/1up.jpg" alt="1UP VIDEOGAMES demo storefront"></a></td>
 </tr>
 <tr>
 <td valign="top">
-<b>Van Boys Partnerships</b><br>
-Sponsor and partnership site for travel creator Brennon Gibson. Brands see his packages and reach, then send an inquiry.<br>
-<sub>1.1M Facebook audience · <a href="https://jacobdvaldez.github.io/vanboys-partnerships/">Live site</a> · <a href="https://github.com/JacobDValdez/vanboys-partnerships">Code</a></sub>
+<b>vanboys.link</b><br>
+Custom link-in-bio site on its own domain for travel creator Brennon Gibson (1.1M Facebook audience). Live YouTube stats, his latest vlog, sponsor codes, a page he updates himself, private visitor stats, and set up to show on Google.<br>
+<sub>Replaces Linktree · <a href="https://vanboys.link">Live site</a> · Also built his <a href="https://jacobdvaldez.github.io/vanboys-partnerships/">sponsor site</a></sub>
 </td>
 <td valign="top">
 <b>1UP VIDEOGAMES demo</b><br>
