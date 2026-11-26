@@ -21,7 +21,7 @@ Five years at Best Buy, four of them fully remote, taking about 50 calls a day a
 <td valign="top">
 <b>vanboys.link</b><br>
 Custom link-in-bio site on its own domain for travel creator Brennon Gibson (1.1M Facebook audience). Live YouTube stats, his latest vlog, sponsor codes, a page he updates himself, private visitor stats, and set up to show on Google.<br>
-<sub>Replaces Linktree · <a href="https://vanboys.link">Live site</a> · Also built his <a href="https://jacobdvaldez.github.io/vanboys-partnerships/">sponsor site</a></sub>
+<sub>Replaces Linktree · <a href="https://vanboys.link">Live site</a> · Also built his <a href="https://jacobdvaldez.github.io/vanboys-website/">website</a></sub>
 </td>
 <td valign="top">
 <b>1UP VIDEOGAMES demo</b><br>
