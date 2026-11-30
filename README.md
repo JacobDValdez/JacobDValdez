@@ -1,14 +1,15 @@
 # Jacob Valdez
 
-**Inbound sales and customer success** · Los Angeles · open to remote roles
+**Founder, [JTravels Media](https://jtravelsmedia.com)** · Inbound sales and customer success · Los Angeles
 
-Five years at Best Buy, four of them fully remote, taking about 50 calls a day and roughly $10,000 in daily revenue while meeting quota. I also build websites and AI tools for small businesses with Claude Code.
+I run JTravels Media, a one-person studio that builds websites and handles sponsorships for creators. Before that: five years at Best Buy, four of them fully remote, taking about 50 calls a day and roughly $10,000 in daily revenue while meeting quota. I build with Claude Code.
 
 ## What I do
 
 - **Inbound sales.** Qualify needs, handle objections, close, and book the next step. At Best Buy that meant protection plans, Geek Squad installs and repeat customers.
 - **Customer experience.** 522 items sold through live auctions on Whatnot, with a 5-star rating across 175 reviews. I handle listings, packing and shipping myself.
-- **Web and AI builds.** Websites and tools for real clients and creators, built with Claude Code and hosted on Cloudflare and GitHub Pages.
+- **Websites and sponsorships for creators.** Through [JTravels Media](https://jtravelsmedia.com) I build creator sites, then find and manage their brand deals: sponsor codes, campaign dates and reports brands can read.
+- **Web and AI builds.** Websites and tools for real clients, built with Claude Code and hosted on Cloudflare and GitHub Pages.
 
 ## Featured projects
 
@@ -37,6 +38,6 @@ I ran my job search like a sales pipeline and built the CRM for it. It pulls lea
 
 ## Open to
 
-Remote roles in inbound sales, SDR, customer success, tech sales and e-commerce. For small businesses, I build websites, booking pages and simple automations.
+Remote roles in inbound sales, SDR, customer success, tech sales and e-commerce. Creators and small businesses: I build websites, sponsor tools and simple automations.
 
-[LinkedIn](https://www.linkedin.com/in/jacobdv323/)
+[jtravelsmedia.com](https://jtravelsmedia.com) · [jake@jtravelsmedia.com](mailto:jake@jtravelsmedia.com) · [LinkedIn](https://www.linkedin.com/in/jacobdv323/)
